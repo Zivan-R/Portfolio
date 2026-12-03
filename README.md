@@ -30,7 +30,7 @@ I made this repo to provide an easy and organized way to know me a little better
      - A personnal "wall" accessible to other users
      - The possibility of commenting posts + liking posts and comments
      - A main live chat (a tribute to the good old days of IRC)
-     - And of course all of this is recorded in a well organized database. (SQLite for convenience)
+     - And of course all of this is recorded in a database. (SQLite for convenience)
   
 - [Deploy and configure an infrastructure for production and testing + CI/CD](https://github.com/Zivan-R/MINI-PROJECT-ansible-jenkins-python) - ***DevOps, Cloud***  
 *Microsoft Azure, Ansible, Git, GitHub, Jenkins, Docker, MySQL, Python, Pytest*
@@ -83,7 +83,7 @@ J'espère que vous apprécierez votre visite !
        - Un "Mur" personnel accessible aux autres utilisateurs
        - Possibilité de commenter des publications + liker les publications et commentaires
        - Un chat principal en direct (hommage aux bons vieux jours de l'IRC)
-       - Et bien sûr, tout cela est enregistré dans une base de données bien organisée (SQLite pour la simplicité)
+       - Et bien sûr, tout cela est enregistré dans une base de données (SQLite pour la simplicité)
       
 - [Déploiement et configuration d'une infrastructure pour la production et les tests + CI/CD](https://github.com/Zivan-R/MINI-PROJECT-ansible-jenkins-python) - ***DevOps, Cloud***  
 *Microsoft Azure, Ansible, Git, GitHub, Jenkins, Docker, MySQL, Python, Pytest*
